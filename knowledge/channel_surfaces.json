@@ -1,0 +1,5 @@
+{
+  "email": {"surface_id": "srf_email_std_v2", "dedupe_namespace": "ns_email_daily", "requires_consent": "email_marketing"},
+  "push":  {"surface_id": "srf_push_app_v1",  "dedupe_namespace": "ns_push_daily",  "requires_consent": "push_marketing"},
+  "sms":   {"surface_id": "srf_sms_txn_v1",   "dedupe_namespace": "ns_sms_weekly",  "requires_consent": "sms_marketing"}
+}

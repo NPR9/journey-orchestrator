@@ -1,0 +1,6 @@
+{"key": "CAMP-103", "fields": {
+  "summary": "PL flash SMS push - INTENTIONALLY BROKEN EXAMPLE",
+  "campaign_type": "promo_blast", "market": "pl",
+  "audience_key": "vip_unknown", "channels": ["sms"],
+  "send_window_start": "2026-07-23T23:30:00",
+  "priority": "High", "reporter": "campaign.manager@example.com"}}

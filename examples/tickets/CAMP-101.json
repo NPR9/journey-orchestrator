@@ -1,0 +1,6 @@
+{"key": "CAMP-101", "fields": {
+  "summary": "DE July loyalty promo blast",
+  "campaign_type": "promo_blast", "market": "de",
+  "audience_key": "loyalty_active", "channels": ["email"],
+  "offer_code": "JULY26-LOYAL-15", "send_window_start": "2026-07-24T10:00:00",
+  "priority": "High", "reporter": "campaign.manager@example.com"}}

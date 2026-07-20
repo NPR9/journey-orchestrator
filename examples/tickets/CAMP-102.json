@@ -1,0 +1,7 @@
+{"key": "CAMP-102", "fields": {
+  "summary": "FR winback lapsed 90d with SMS escalation",
+  "campaign_type": "winback", "market": "fr",
+  "audience_key": "lapsed_90d", "channels": ["email", "sms"],
+  "offer_code": "FR-BACK-20", "lapse_days": 90,
+  "send_window_start": "2026-07-25T11:00:00",
+  "priority": "Medium", "reporter": "campaign.manager@example.com"}}

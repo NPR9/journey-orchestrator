@@ -1,0 +1,4 @@
+{"market": "es", "display": "Spain", "allowed_channels": ["email", "push", "sms"],
+ "quiet_hours": {"start": "22:00", "end": "09:00"}, "timezone": "Europe/Madrid",
+ "exceptions": {"legal_footer_id": "ftr_es_v2"},
+ "audiences": {"loyalty_active": "aud_mock_es_4001", "lapsed_90d": "aud_mock_es_4002", "new_signups": "aud_mock_es_4003", "cart_abandoners": "aud_mock_es_4004"}}

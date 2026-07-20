@@ -1,0 +1,4 @@
+{"market": "it", "display": "Italy", "allowed_channels": ["email", "sms"],
+ "quiet_hours": {"start": "21:00", "end": "09:00"}, "timezone": "Europe/Rome",
+ "exceptions": {"legal_footer_id": "ftr_it_v3", "promo_registry_check": true},
+ "audiences": {"loyalty_active": "aud_mock_it_3001", "lapsed_90d": "aud_mock_it_3002", "new_signups": "aud_mock_it_3003", "cart_abandoners": "aud_mock_it_3004"}}

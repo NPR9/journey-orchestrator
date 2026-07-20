@@ -1,0 +1,4 @@
+{"market": "nl", "display": "Netherlands", "allowed_channels": ["email", "push", "sms"],
+ "quiet_hours": {"start": "21:00", "end": "08:00"}, "timezone": "Europe/Amsterdam",
+ "exceptions": {"legal_footer_id": "ftr_nl_v2"},
+ "audiences": {"loyalty_active": "aud_mock_nl_6001", "lapsed_90d": "aud_mock_nl_6002", "new_signups": "aud_mock_nl_6003", "cart_abandoners": "aud_mock_nl_6004"}}

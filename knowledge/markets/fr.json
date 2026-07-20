@@ -1,0 +1,4 @@
+{"market": "fr", "display": "France", "allowed_channels": ["email", "push", "sms"],
+ "quiet_hours": {"start": "22:00", "end": "08:00"}, "timezone": "Europe/Paris",
+ "exceptions": {"sms_sender_id": "MOCKBRAND", "legal_footer_id": "ftr_fr_v2"},
+ "audiences": {"loyalty_active": "aud_mock_fr_2001", "lapsed_90d": "aud_mock_fr_2002", "new_signups": "aud_mock_fr_2003", "cart_abandoners": "aud_mock_fr_2004"}}

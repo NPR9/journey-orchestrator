@@ -1,0 +1,32 @@
+{
+  "patterns": {
+    "promo_blast": {
+      "description": "Single-wave promotional send to a target audience segment",
+      "required_fields": ["audience_key", "offer_code", "send_window_start"],
+      "graph": ["entry_audience", "consent_gate", "frequency_cap", "channel_send", "exit"],
+      "default_channels": ["email"],
+      "max_channels": 2
+    },
+    "welcome_series": {
+      "description": "3-touch onboarding journey triggered on signup event",
+      "required_fields": ["audience_key"],
+      "graph": ["entry_event", "consent_gate", "channel_send", "wait_2d", "channel_send", "wait_3d", "conditional_split_engagement", "channel_send", "exit"],
+      "default_channels": ["email", "push"],
+      "max_channels": 3
+    },
+    "winback": {
+      "description": "Lapsed-customer reactivation with incentive escalation",
+      "required_fields": ["audience_key", "offer_code", "lapse_days"],
+      "graph": ["entry_audience", "consent_gate", "channel_send", "wait_5d", "conditional_split_open", "channel_send_escalated", "exit"],
+      "default_channels": ["email", "sms"],
+      "max_channels": 3
+    },
+    "abandoned_cart": {
+      "description": "Event-triggered cart recovery, 2-touch with suppression on purchase",
+      "required_fields": ["audience_key", "suppression_event"],
+      "graph": ["entry_event", "consent_gate", "wait_2h", "purchase_suppression", "channel_send", "wait_22h", "purchase_suppression", "channel_send", "exit"],
+      "default_channels": ["email"],
+      "max_channels": 2
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{"market": "de", "display": "Germany", "allowed_channels": ["email", "push"],
+ "quiet_hours": {"start": "20:00", "end": "08:00"}, "timezone": "Europe/Berlin",
+ "exceptions": {"double_opt_in_required": true, "legal_footer_id": "ftr_de_gdpr_v4"},
+ "audiences": {"loyalty_active": "aud_mock_de_1001", "lapsed_90d": "aud_mock_de_1002", "new_signups": "aud_mock_de_1003", "cart_abandoners": "aud_mock_de_1004"}}

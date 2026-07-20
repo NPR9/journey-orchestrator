@@ -1,0 +1,4 @@
+{"market": "pl", "display": "Poland", "allowed_channels": ["email", "push"],
+ "quiet_hours": {"start": "21:00", "end": "07:00"}, "timezone": "Europe/Warsaw",
+ "exceptions": {"sms_blocked_reason": "market_policy_2025_q3", "legal_footer_id": "ftr_pl_v1"},
+ "audiences": {"loyalty_active": "aud_mock_pl_5001", "lapsed_90d": "aud_mock_pl_5002", "new_signups": "aud_mock_pl_5003", "cart_abandoners": "aud_mock_pl_5004"}}
