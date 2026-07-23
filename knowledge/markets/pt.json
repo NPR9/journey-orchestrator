@@ -1,0 +1,1 @@
+{"market": "pt", "display": "Portugal", "allowed_channels": ["email", "push", "sms"], "quiet_hours": {"start": "22:00", "end": "08:00"}, "timezone": "Europe/Lisbon", "exceptions": {"legal_footer_id": "ftr_pt_v1"}, "audiences": {"loyalty_active": "aud_mock_pt_7001", "lapsed_90d": "aud_mock_pt_7002", "new_signups": "aud_mock_pt_7003", "cart_abandoners": "aud_mock_pt_7004"}}
