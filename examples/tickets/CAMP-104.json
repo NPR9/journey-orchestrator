@@ -1,0 +1,1 @@
+{"key": "CAMP-104", "fields": {"summary": "PT new signups welcome series", "campaign_type": "welcome_series", "market": "pt", "audience_key": "new_signups", "channels": ["email", "push"], "send_window_start": "2026-07-28T09:00:00", "priority": "High", "reporter": "campaign.manager@example.com"}}
