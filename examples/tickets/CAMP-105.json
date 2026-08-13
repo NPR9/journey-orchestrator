@@ -1,0 +1,1 @@
+{"key": "CAMP-105", "fields": {"summary": "NL abandoned cart recovery email", "campaign_type": "abandoned_cart", "market": "nl", "audience_key": "cart_abandoners", "channels": ["email"], "suppression_event": "purchase", "send_window_start": "2026-07-29T10:00:00", "priority": "High", "reporter": "campaign.manager@example.com"}}
